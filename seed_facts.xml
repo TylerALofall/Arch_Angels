@@ -1,0 +1,30 @@
+<?xml version="1.0" ?>
+<ExhibitList court="United States Court of Appeals for the Ninth Circuit" caseNumber="24-12345">
+  <Exhibit id="1">
+    <ExhibitNumber>1</ExhibitNumber>
+    <Title>Trial Transcript</Title>
+    <Date>2023-01-15</Date>
+    <Description>Official transcript of trial proceedings before the Honorable District Court</Description>
+    <DocType>Transcript</DocType>
+    <BatesNumber>BATES-001</BatesNumber>
+    <Pages>125</Pages>
+  </Exhibit>
+  <Exhibit id="2">
+    <ExhibitNumber>2</ExhibitNumber>
+    <Title>Police Report</Title>
+    <Date>2022-10-05</Date>
+    <Description>Initial incident report filed by Officer Smith badge number 4821</Description>
+    <DocType>Police Report</DocType>
+    <BatesNumber>BATES-126</BatesNumber>
+    <Pages>8</Pages>
+  </Exhibit>
+  <Exhibit id="3">
+    <ExhibitNumber>3</ExhibitNumber>
+    <Title>Expert Witness Report</Title>
+    <Date>2022-11-30</Date>
+    <Description>Expert witness report on economic damages prepared by Dr. Patricia Jones, Ph.D.</Description>
+    <DocType>Expert Report</DocType>
+    <BatesNumber>BATES-134</BatesNumber>
+    <Pages>45</Pages>
+  </Exhibit>
+</ExhibitList>
