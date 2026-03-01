@@ -1,0 +1,4 @@
+exhibit_number|title|date|description|doc_type|bates_number|pages
+I|Email Correspondence|2022-08-10|Email exchanges between parties regarding the incident dated August 10, 2022|Correspondence|BATES-269|3
+II|Photograph|2022-08-11|Photograph of the scene taken the morning after the incident|Photograph|BATES-272|1
+III|Deposition of John Doe|2023-03-22|Deposition transcript of key witness John Doe taken March 22, 2023|Deposition|BATES-273|88

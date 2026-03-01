@@ -1,0 +1,29 @@
+[
+  {
+    "exhibit_number": "A",
+    "title": "Expert Witness Report",
+    "date": "2022-11-30",
+    "description": "Expert witness report on economic damages prepared by Dr. Patricia Jones, Ph.D.",
+    "doc_type": "Expert Report",
+    "bates_number": "BATES-135",
+    "pages": "45"
+  },
+  {
+    "exhibit_number": "B",
+    "title": "Medical Records",
+    "date": "2022-09-15",
+    "description": "Inpatient and outpatient medical records from Saint Mary Hospital spanning 2022-2023",
+    "doc_type": "Medical Records",
+    "bates_number": "BATES-180",
+    "pages": "67"
+  },
+  {
+    "exhibit_number": "C",
+    "title": "Wage and Employment Records",
+    "date": "2023-02-01",
+    "description": "Certified payroll and employment records from appellant's employer for years 2019-2022",
+    "doc_type": "Employment Records",
+    "bates_number": "BATES-247",
+    "pages": "22"
+  }
+]
